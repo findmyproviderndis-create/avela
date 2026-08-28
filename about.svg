@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" role="img" aria-label="Illustration of two people walking together outdoors among hills, trees and flowers">
+  <defs>
+    <g id="bloom2">
+      <path d="M0 0 C -3 -20 3 -20 0 -40" fill="none" stroke="#2C3A31" stroke-width="4" stroke-linecap="round"/>
+      <g transform="translate(0,-44)">
+        <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#F8C624"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#F8C624" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#F8C624" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#F8C624" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#F8C624" transform="rotate(288)"/>
+        <circle cx="0" cy="0" r="5.5" fill="#E0AC09"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- sky -->
+  <rect width="500" height="400" fill="#F4EDDD"/>
+  <circle cx="74" cy="72" r="60" fill="#FCE9A6" opacity="0.6"/>
+  <circle cx="74" cy="72" r="34" fill="#F8C624"/>
+  <rect x="180" y="52" width="80" height="16" rx="8" fill="#FBF7EE"/>
+  <rect x="212" y="34" width="54" height="16" rx="8" fill="#FBF7EE"/>
+  <rect x="368" y="86" width="64" height="14" rx="7" fill="#FBF7EE" opacity="0.9"/>
+  <path d="M392 130 q7 -9 14 0 q7 -9 14 0" fill="none" stroke="#46594D" stroke-width="3" stroke-linecap="round"/>
+  <path d="M348 108 q6 -8 12 0 q6 -8 12 0" fill="none" stroke="#46594D" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- distant hill -->
+  <ellipse cx="360" cy="400" rx="330" ry="170" fill="#E8EDE8"/>
+  <!-- main grass -->
+  <ellipse cx="230" cy="500" rx="420" ry="230" fill="#6E8275"/>
+
+  <!-- winding path -->
+  <path d="M150 410 Q 230 350 322 306" fill="none" stroke="#FBF7EE" stroke-width="58" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- trees on the left -->
+  <rect x="84" y="240" width="11" height="62" rx="5" fill="#2C3A31"/>
+  <circle cx="90" cy="216" r="36" fill="#46594D"/>
+  <circle cx="66" cy="234" r="22" fill="#6E8275"/>
+  <circle cx="112" cy="230" r="20" fill="#6E8275"/>
+  <rect x="446" y="236" width="9" height="46" rx="4" fill="#2C3A31"/>
+  <circle cx="450" cy="218" r="26" fill="#46594D"/>
+  <circle cx="468" cy="232" r="15" fill="#6E8275"/>
+
+  <!-- ===== person one (left, walking) ===== -->
+  <path d="M296 246 L286 302" stroke="#2C3A31" stroke-width="12" stroke-linecap="round"/>
+  <path d="M308 246 L320 302" stroke="#2C3A31" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="283" cy="308" rx="11" ry="5" fill="#2C3A31"/>
+  <ellipse cx="324" cy="308" rx="11" ry="5" fill="#2C3A31"/>
+  <rect x="284" y="184" width="36" height="66" rx="16" fill="#46594D"/>
+  <path d="M290 200 L278 234" stroke="#46594D" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="277" cy="238" r="6.5" fill="#A9714B"/>
+  <circle cx="302" cy="164" r="17" fill="#A9714B"/>
+  <path d="M285 164 a17 17 0 0 1 34 0 l -5 0 a12 12 0 0 0 -24 0 z" fill="#3A2E28"/>
+  <path d="M314 202 L336 222" stroke="#46594D" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- ===== person two (right, with walking stick) ===== -->
+  <path d="M352 252 L346 302" stroke="#2C3A31" stroke-width="11" stroke-linecap="round"/>
+  <path d="M362 252 L370 302" stroke="#2C3A31" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="344" cy="308" rx="10" ry="5" fill="#2C3A31"/>
+  <ellipse cx="373" cy="308" rx="10" ry="5" fill="#2C3A31"/>
+  <rect x="342" y="196" width="32" height="60" rx="14" fill="#E0AC09"/>
+  <circle cx="358" cy="178" r="15" fill="#E8B48E"/>
+  <path d="M343 178 a15 15 0 0 1 30 0 l -4 0 a11 11 0 0 0 -22 0 z" fill="#6B4A36"/>
+  <circle cx="370" cy="166" r="6" fill="#6B4A36"/>
+  <!-- joined hands -->
+  <path d="M346 210 L338 224" stroke="#E0AC09" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="337" cy="224" r="6.5" fill="#E8B48E"/>
+  <!-- walking stick -->
+  <path d="M372 212 L372 228" stroke="#E0AC09" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="373" cy="232" r="6" fill="#E8B48E"/>
+  <path d="M376 232 L382 306" stroke="#2C3A31" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- foreground band -->
+  <ellipse cx="210" cy="510" rx="380" ry="150" fill="#46594D"/>
+  <use href="#bloom2" transform="translate(70 396)"/>
+  <use href="#bloom2" transform="translate(120 412) scale(0.75)"/>
+  <use href="#bloom2" transform="translate(420 392) scale(0.9)"/>
+  <use href="#bloom2" transform="translate(465 408) scale(0.65)"/>
+  <use href="#bloom2" transform="translate(250 424) scale(0.8)"/>
+  <ellipse cx="180" cy="392" rx="16" ry="6" fill="#FCE9A6" opacity="0.5"/>
+  <ellipse cx="330" cy="398" rx="14" ry="5" fill="#FCE9A6" opacity="0.5"/>
+</svg>
