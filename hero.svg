@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Illustration of a support worker and a participant who uses a wheelchair, holding hands among flowers">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Illustration of a support worker and a participant who uses a wheelchair, holding hands among flowers">
   <defs>
     <g id="bloom">
       <path d="M0 0 C -4 -26 4 -26 0 -52" fill="none" stroke="#46594D" stroke-width="5" stroke-linecap="round"/>
@@ -16,75 +16,65 @@
   </defs>
 
   <!-- background -->
-  <rect width="400" height="500" fill="#F4EDDD"/>
-  <circle cx="322" cy="92" r="145" fill="#FCE9A6" opacity="0.55"/>
-  <circle cx="30" cy="430" r="150" fill="#E8EDE8" opacity="0.8"/>
-  <circle cx="318" cy="88" r="44" fill="#F8C624"/>
-  <circle cx="318" cy="88" r="58" fill="none" stroke="#F8C624" stroke-width="3" opacity="0.4"/>
+  <rect width="480" height="360" fill="#F4EDDD"/>
+  <circle cx="400" cy="72" r="112" fill="#FCE9A6" opacity="0.55"/>
+  <circle cx="34" cy="310" r="130" fill="#E8EDE8" opacity="0.8"/>
+  <circle cx="398" cy="72" r="38" fill="#F8C624"/>
+  <circle cx="398" cy="72" r="50" fill="none" stroke="#F8C624" stroke-width="3" opacity="0.4"/>
 
   <!-- soft clouds -->
-  <rect x="52" y="74" width="76" height="16" rx="8" fill="#FBF7EE"/>
-  <rect x="76" y="56" width="52" height="16" rx="8" fill="#FBF7EE"/>
-  <rect x="210" y="150" width="58" height="14" rx="7" fill="#FBF7EE" opacity="0.85"/>
+  <rect x="58" y="52" width="72" height="15" rx="7.5" fill="#FBF7EE"/>
+  <rect x="82" y="35" width="48" height="15" rx="7.5" fill="#FBF7EE"/>
+  <rect x="216" y="66" width="56" height="13" rx="6.5" fill="#FBF7EE" opacity="0.85"/>
 
   <!-- ground -->
-  <ellipse cx="200" cy="540" rx="310" ry="160" fill="#6E8275"/>
-  <ellipse cx="330" cy="560" rx="260" ry="140" fill="#46594D"/>
+  <ellipse cx="240" cy="404" rx="310" ry="115" fill="#6E8275"/>
+  <ellipse cx="390" cy="424" rx="270" ry="105" fill="#46594D"/>
 
-  <!-- ===== standing support worker (left) ===== -->
-  <!-- legs -->
-  <path d="M138 328 L138 402" stroke="#2C3A31" stroke-width="16" stroke-linecap="round"/>
-  <path d="M160 328 L160 402" stroke="#2C3A31" stroke-width="16" stroke-linecap="round"/>
-  <ellipse cx="132" cy="410" rx="15" ry="7" fill="#2C3A31"/>
-  <ellipse cx="166" cy="410" rx="15" ry="7" fill="#2C3A31"/>
-  <!-- torso -->
-  <rect x="124" y="244" width="50" height="92" rx="24" fill="#46594D"/>
-  <!-- left arm hanging -->
-  <path d="M132 264 L120 318" stroke="#46594D" stroke-width="13" stroke-linecap="round"/>
-  <circle cx="119" cy="323" r="8" fill="#A9714B"/>
-  <!-- head -->
-  <circle cx="149" cy="219" r="22" fill="#A9714B"/>
-  <path d="M127 219 a22 22 0 0 1 44 0 l -6 0 a16 16 0 0 0 -32 0 z" fill="#3A2E28"/>
-  <!-- reaching arm -->
-  <path d="M164 262 L198 291" stroke="#46594D" stroke-width="13" stroke-linecap="round"/>
-  <circle cx="201" cy="294" r="9" fill="#A9714B"/>
+  <!-- ===== figures ===== -->
+  <g transform="translate(60,-42) scale(0.85)">
+    <!-- standing support worker (left) -->
+    <path d="M138 328 L138 402" stroke="#2C3A31" stroke-width="16" stroke-linecap="round"/>
+    <path d="M160 328 L160 402" stroke="#2C3A31" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="132" cy="410" rx="15" ry="7" fill="#2C3A31"/>
+    <ellipse cx="166" cy="410" rx="15" ry="7" fill="#2C3A31"/>
+    <rect x="124" y="244" width="50" height="92" rx="24" fill="#46594D"/>
+    <path d="M132 264 L120 318" stroke="#46594D" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="119" cy="323" r="8" fill="#A9714B"/>
+    <circle cx="149" cy="219" r="22" fill="#A9714B"/>
+    <path d="M127 219 a22 22 0 0 1 44 0 l -6 0 a16 16 0 0 0 -32 0 z" fill="#3A2E28"/>
+    <path d="M164 262 L198 291" stroke="#46594D" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="201" cy="294" r="9" fill="#A9714B"/>
 
-  <!-- ===== participant in wheelchair (right) ===== -->
-  <!-- chair back + seat -->
-  <rect x="232" y="268" width="13" height="76" rx="6" fill="#2C3A31"/>
-  <rect x="232" y="334" width="66" height="13" rx="6" fill="#2C3A31"/>
-  <!-- legs -->
-  <rect x="250" y="318" width="48" height="17" rx="8" fill="#46594D"/>
-  <path d="M292 330 L292 372" stroke="#46594D" stroke-width="14" stroke-linecap="round"/>
-  <ellipse cx="297" cy="379" rx="13" ry="6" fill="#2C3A31"/>
-  <!-- footrest -->
-  <path d="M296 350 L306 382 L316 382" fill="none" stroke="#2C3A31" stroke-width="5" stroke-linecap="round"/>
-  <!-- torso -->
-  <rect x="244" y="258" width="46" height="72" rx="20" fill="#E0AC09"/>
-  <!-- head -->
-  <circle cx="268" cy="236" r="21" fill="#E8B48E"/>
-  <path d="M247 236 a21 21 0 0 1 42 0 l -5 0 a16 16 0 0 0 -32 0 z" fill="#6B4A36"/>
-  <circle cx="284" cy="219" r="8" fill="#6B4A36"/>
-  <!-- reaching arm, hands meet -->
-  <path d="M250 276 L206 294" stroke="#E0AC09" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="204" cy="296" r="8" fill="#E8B48E"/>
-  <!-- rear wheel (in front of frame) -->
-  <circle cx="256" cy="362" r="37" fill="none" stroke="#2C3A31" stroke-width="8"/>
-  <circle cx="256" cy="362" r="6" fill="#2C3A31"/>
-  <path d="M256 331 L256 393 M225 362 L287 362" stroke="#2C3A31" stroke-width="4"/>
-  <!-- caster wheel -->
-  <circle cx="306" cy="386" r="9" fill="none" stroke="#2C3A31" stroke-width="6"/>
+    <!-- participant in wheelchair (right) -->
+    <rect x="232" y="268" width="13" height="76" rx="6" fill="#2C3A31"/>
+    <rect x="232" y="334" width="66" height="13" rx="6" fill="#2C3A31"/>
+    <rect x="250" y="318" width="48" height="17" rx="8" fill="#46594D"/>
+    <path d="M292 330 L292 372" stroke="#46594D" stroke-width="14" stroke-linecap="round"/>
+    <ellipse cx="297" cy="379" rx="13" ry="6" fill="#2C3A31"/>
+    <path d="M296 350 L306 382 L316 382" fill="none" stroke="#2C3A31" stroke-width="5" stroke-linecap="round"/>
+    <rect x="244" y="258" width="46" height="72" rx="20" fill="#E0AC09"/>
+    <circle cx="268" cy="236" r="21" fill="#E8B48E"/>
+    <path d="M247 236 a21 21 0 0 1 42 0 l -5 0 a16 16 0 0 0 -32 0 z" fill="#6B4A36"/>
+    <circle cx="284" cy="219" r="8" fill="#6B4A36"/>
+    <path d="M250 276 L206 294" stroke="#E0AC09" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="204" cy="296" r="8" fill="#E8B48E"/>
+    <circle cx="256" cy="362" r="37" fill="none" stroke="#2C3A31" stroke-width="8"/>
+    <circle cx="256" cy="362" r="6" fill="#2C3A31"/>
+    <path d="M256 331 L256 393 M225 362 L287 362" stroke="#2C3A31" stroke-width="4"/>
+    <circle cx="306" cy="386" r="9" fill="none" stroke="#2C3A31" stroke-width="6"/>
+  </g>
 
   <!-- blooms in the foreground -->
-  <use href="#bloom" transform="translate(58 452)"/>
-  <use href="#bloom" transform="translate(96 476) scale(0.7)"/>
-  <use href="#bloom" transform="translate(342 468) scale(0.9)"/>
-  <use href="#bloom" transform="translate(310 496) scale(0.6)"/>
-  <ellipse cx="190" cy="470" rx="14" ry="6" fill="#FCE9A6" opacity="0.6"/>
-  <ellipse cx="240" cy="488" rx="18" ry="7" fill="#FCE9A6" opacity="0.45"/>
+  <use href="#bloom" transform="translate(64 336)"/>
+  <use href="#bloom" transform="translate(104 354) scale(0.7)"/>
+  <use href="#bloom" transform="translate(416 340) scale(0.9)"/>
+  <use href="#bloom" transform="translate(382 358) scale(0.6)"/>
+  <ellipse cx="200" cy="344" rx="14" ry="6" fill="#FCE9A6" opacity="0.6"/>
+  <ellipse cx="250" cy="354" rx="18" ry="7" fill="#FCE9A6" opacity="0.45"/>
 
   <!-- little sparkles -->
-  <circle cx="90" cy="170" r="4" fill="#F8C624" opacity="0.7"/>
-  <circle cx="352" cy="200" r="3.5" fill="#F8C624" opacity="0.7"/>
-  <circle cx="206" cy="120" r="3" fill="#E0AC09" opacity="0.6"/>
+  <circle cx="96" cy="130" r="4" fill="#F8C624" opacity="0.7"/>
+  <circle cx="356" cy="176" r="3.5" fill="#F8C624" opacity="0.7"/>
+  <circle cx="196" cy="104" r="3" fill="#E0AC09" opacity="0.6"/>
 </svg>
