@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Avela Care — NDIS support that helps you flourish</title>
+<meta name="description" content="Avela Care is an NDIS support provider delivering warm, person-centred disability support across Lake Macquarie, Maitland and the Hunter." />
+<link rel="icon" href="./flower.png" />
+<meta property="og:title" content="Avela Care — NDIS support that helps you flourish" />
+<meta property="og:description" content="Warm, person-centred disability support across Lake Macquarie, Maitland and the Hunter." />
+<meta property="og:image" content="https://avelacare.com.au/logo.png" />
+<meta property="og:url" content="https://avelacare.com.au/" />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="./styles.css" />
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; color: #2B322D; background: #FBF7EE; }
+  .font-display { font-family: 'Fraunces', serif; }
+  .accent-italic { font-style: italic; color: #E0AC09; }
+  /* Warm photo placeholders — swap the background-image for a real photo later */
+  .ph { position: relative; overflow: hidden; background:
+        radial-gradient(120% 120% at 0% 0%, #E8EDE8 0%, transparent 55%),
+        radial-gradient(120% 120% at 100% 100%, #FCE9A6 0%, transparent 55%),
+        linear-gradient(135deg, #EFEAD8 0%, #FBF7EE 50%, #E8EDE8 100%); }
+  .ph::after { content: attr(data-label); position: absolute; left: 0; right: 0; bottom: 14px;
+        text-align: center; font-size: 12px; letter-spacing: .04em; color: #6E8275;
+        font-weight: 500; padding: 0 16px; }
+  .ph svg { position: absolute; inset: 0; margin: auto; width: 56px; height: 56px; opacity: .35; color: #6E8275; }
+  .nav-link { position: relative; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; height:2px; width:0; background:#F8C624; transition:width .25s; }
+  .nav-link:hover::after { width:100%; }
+  .arrow-btn svg { transition: transform .25s; }
+  .arrow-btn:hover svg { transform: translateX(3px); }
+  .svc:hover { transform: translateY(-4px); }
+  .svc { transition: transform .25s, box-shadow .25s; }
+
+  /* ---- Scroll-reveal animation ---- */
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  .reveal-group > * { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal-group.in > * { opacity: 1; transform: none; }
+
+  /* ---- Getting-started stepper ---- */
+  .step-btn { transition: border-color .25s, background .25s, box-shadow .25s; cursor: pointer; }
+  .step-btn.active { border-color: rgba(248,198,36,.85); background: #FFF9E3; box-shadow: 0 10px 30px -18px rgba(44,58,49,.30); }
+  .step-panel { transition: opacity .3s ease, transform .3s ease; }
+  .step-panel.out { opacity: 0; transform: translateY(12px); }
+  .step-dot { height: 6px; border-radius: 999px; background: #E8EDE8; transition: width .3s, background .3s; width: 14px; }
+  .step-dot.active { width: 34px; background: #F8C624; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal, .reveal-group > * { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .step-panel { transition: none !important; }
+  }
+</style>
+</head>
+
+<body class="antialiased">
+
+<!-- ================= HEADER ================= -->
+<header class="sticky top-0 z-50 bg-cream/85 backdrop-blur border-b border-sage-soft">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 sm:px-8">
+    <a href="#top" class="flex items-center"><img src="./logo.png" alt="Avela Care" class="h-12 w-auto sm:h-14" /></a>
+    <nav class="hidden items-center gap-8 text-[15px] font-medium text-sage lg:flex">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#how" class="nav-link">Getting started</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:0400000000" class="hidden text-[15px] font-semibold text-sage md:block">0400 000 000</a>
+      <a href="#contact" class="arrow-btn inline-flex items-center gap-2 rounded-full bg-sage px-5 py-2.5 text-[14.5px] font-semibold text-cream shadow-card transition hover:bg-sage-dark">
+        Make a referral
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="flex h-11 w-11 items-center justify-center rounded-full border border-sage/25 text-sage lg:hidden">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden border-t border-sage-soft bg-cream lg:hidden">
+    <nav class="mx-auto flex max-w-7xl flex-col px-5 py-3 text-[16px] font-medium text-sage sm:px-8">
+      <a href="#services" class="py-3 border-b border-sage-soft/70">Services</a>
+      <a href="#about" class="py-3 border-b border-sage-soft/70">About</a>
+      <a href="#how" class="py-3 border-b border-sage-soft/70">Getting started</a>
+      <a href="#contact" class="py-3">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="relative overflow-hidden">
+  <!-- organic background blobs -->
+  <div class="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-gold-soft/60 blur-3xl"></div>
+  <div class="pointer-events-none absolute -right-24 top-40 h-96 w-96 rounded-full bg-sage-soft/70 blur-3xl"></div>
+
+  <div class="relative mx-auto grid max-w-7xl items-start gap-12 px-5 py-10 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:py-14">
+    <!-- copy -->
+    <div class="reveal">
+      <span class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold-soft/50 px-4 py-1.5 text-[13px] font-semibold text-sage">
+        <span class="h-2 w-2 rounded-full bg-gold"></span> Plan &amp; self-managed welcome
+      </span>
+      <h1 class="font-display mt-6 text-[2.7rem] font-medium leading-[1.04] tracking-tight text-sage sm:text-6xl">
+        Skilled support,<br class="hidden sm:block" /> built around <span class="accent-italic">you</span>.
+      </h1>
+      <p class="mt-6 max-w-xl text-[17px] leading-relaxed text-ink/80">
+        Avela Care provides a broad range of NDIS supports across Lake Macquarie, Maitland and the Hunter — warm, reliable support workers matched to you, your goals and the way you like things done.
+      </p>
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a href="#contact" class="arrow-btn inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3.5 text-[15.5px] font-semibold text-sage-dark shadow-card transition hover:bg-gold-deep">
+          Find support
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="tel:0400000000" class="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-6 py-3.5 text-[15.5px] font-semibold text-sage transition hover:border-sage/60">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          Call us
+        </a>
+      </div>
+      <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px] font-medium text-sage-mid">
+        <span class="inline-flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F8C624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All NDIS supports</span>
+        <span class="inline-flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F8C624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Consistent, matched workers</span>
+        <span class="inline-flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F8C624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All ages welcome</span>
+      </div>
+    </div>
+
+    <!-- hero image -->
+    <div class="relative reveal" style="transition-delay:.15s">
+      <div class="ph aspect-[4/5] w-full rounded-[2.2rem] shadow-soft ring-1 ring-sage-soft" data-label="Photo — support worker &amp; participant, warm &amp; candid">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 3-2 6 5"/></svg>
+      </div>
+      <!-- floating badge card -->
+      <div class="absolute -bottom-6 -left-6 hidden max-w-[15rem] rounded-2xl bg-white p-4 shadow-card ring-1 ring-sage-soft sm:block">
+        <p class="text-[13px] font-semibold uppercase tracking-[0.12em] text-gold-deep">Local &amp; caring</p>
+        <p class="mt-1.5 text-[13.5px] leading-snug text-ink/80">A small Hunter team that knows your name — not a call centre.</p>
+      </div>
+      <!-- floating flower accent -->
+      <img src="./flower.png" alt="" class="absolute -right-3 -top-9 h-28 w-auto drop-shadow-md" />
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<section class="bg-sage text-cream">
+  <div class="reveal-group mx-auto grid max-w-7xl grid-cols-2 gap-6 px-5 py-9 sm:px-8 md:grid-cols-4">
+    <div><p class="font-display text-3xl text-gold">NDIS</p><p class="mt-1 text-[14px] text-cream/75">Plan &amp; self-managed</p></div>
+    <div><p class="font-display text-3xl text-gold">1:1</p><p class="mt-1 text-[14px] text-cream/75">Matched, consistent workers</p></div>
+    <div><p class="font-display text-3xl text-gold">Local</p><p class="mt-1 text-[14px] text-cream/75">Lake Macquarie, Maitland &amp; Hunter</p></div>
+    <div><p class="font-display text-3xl text-gold">7 days</p><p class="mt-1 text-[14px] text-cream/75">Flexible, responsive support</p></div>
+  </div>
+</section>
+
+<!-- ================= WHY WE'RE DIFFERENT ================= -->
+<section id="different" class="mx-auto max-w-7xl px-5 py-20 sm:px-8">
+  <div class="max-w-2xl reveal">
+    <span class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold-deep">What makes us different</span>
+    <h2 class="font-display mt-3 text-4xl leading-tight text-sage sm:text-5xl">Care that shows up — and <span class="accent-italic">follows through</span></h2>
+    <p class="mt-4 text-[16.5px] leading-relaxed text-ink/75">We keep things simple: the right person, turning up on time, doing what they said they'd do. Most providers send whoever's free — we take the time to match you with someone who fits.</p>
+  </div>
+
+  <div class="reveal-group mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><path d="M2 20c0-3.3 3.1-5 7-5s7 1.7 7 5"/><path d="m16 8 2 2 4-4"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Matched, consistent workers</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">We match you with workers who suit your personality and needs — and keep them consistent, so you're not re-explaining yourself to strangers.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5s1.5 2.5 4 2.5 4-2.5 4-2.5"/><path d="M9 9.5h.01M15 9.5h.01"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">All ages, all disabilities</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">From young people to older adults — physical, intellectual, psychosocial and everything in between. Everyone is welcome here.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Flexible &amp; responsive</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Life changes, and your supports should keep up. We flex around your routine, your appointments and the weeks that don't go to plan.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Family-inclusive</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">We work alongside the people who know you best — keeping family and carers in the loop, without ever talking over you.</p>
+    </article>
+  </div>
+
+  <p class="reveal mt-7 text-[14.5px] text-sage-mid">Not sure if we're the right fit? <a href="#contact" class="font-semibold text-gold-deep underline decoration-gold/40 underline-offset-2 hover:decoration-gold">Ask us — we'll be honest.</a></p>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="mx-auto max-w-7xl px-5 py-20 sm:px-8">
+  <div class="max-w-2xl reveal">
+    <span class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold-deep">How we support you</span>
+    <h2 class="font-display mt-3 text-4xl leading-tight text-sage sm:text-5xl">Everyday support, built around <span class="accent-italic">your</span> goals</h2>
+    <p class="mt-4 text-[16.5px] leading-relaxed text-ink/75">Whatever your plan covers, we make it simple. Here are the supports we provide most — tell us what you need and we’ll tailor it to you.</p>
+  </div>
+
+  <div class="reveal-group mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- card template -->
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h12"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Daily living &amp; personal care</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Respectful help with the everyday — getting ready, meals, medication prompts, and keeping the home running.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2 20c0-3.3 3.1-5 7-5s7 1.7 7 5M16.5 14c2.5 0 4.5 1.4 4.5 4"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Community participation</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Getting out and about — appointments, social outings, classes, sport and the things that bring you joy.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">In-home &amp; independent living</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Support to live the way you want at home — building skills, confidence and independence at your own pace.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3V8h12l4 5v4h-2M9 17h6"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Transport &amp; access</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Safe, reliable transport to get you where you need to be — and the freedom to say yes to more.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Social &amp; recreation</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Connection matters. We help you build friendships, hobbies and a routine that feels good.</p>
+    </article>
+
+    <article class="svc rounded-3xl border border-sage-soft bg-white p-7 shadow-card">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M12 8a4 4 0 0 1 4 4c0 3-4 8-4 8s-4-5-4-8a4 4 0 0 1 4-4Z"/></svg>
+      </div>
+      <h3 class="font-display mt-5 text-[22px] text-sage">Skill &amp; capacity building</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-ink/70">Practical coaching toward your goals — cooking, budgeting, travel, work readiness and more.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= WHY AVELA ================= -->
+<section id="about" class="bg-cream-deep/60">
+  <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-2">
+    <div class="relative order-2 lg:order-1 reveal">
+      <div class="ph aspect-[5/4] w-full rounded-[2.2rem] shadow-soft ring-1 ring-sage-soft" data-label="Photo — a real moment of care, outdoors or at home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 3-2 6 5"/></svg>
+      </div>
+      <div class="absolute -right-5 -bottom-5 hidden rounded-2xl bg-gold px-5 py-4 text-sage-dark shadow-card sm:block">
+        <p class="font-display text-2xl leading-none">Small team,</p>
+        <p class="font-display text-2xl leading-none">big heart.</p>
+      </div>
+    </div>
+
+    <div class="order-1 lg:order-2 reveal" style="transition-delay:.12s">
+      <span class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold-deep">Why Avela</span>
+      <h2 class="font-display mt-3 text-4xl leading-tight text-sage sm:text-[2.8rem]">Care that grows <span class="accent-italic">with</span> you</h2>
+      <p class="mt-5 text-[16.5px] leading-relaxed text-ink/75">
+        Our name says it: like the flower in our logo, we’re here to help people bloom. We’re a local team who believe good support
+        starts with a real relationship — knowing your story, your routine and what a good day looks like for you.
+      </p>
+      <p class="mt-4 text-[16.5px] leading-relaxed text-ink/75">
+        No call centres, no rotating strangers. Just consistent, caring people who turn up, follow through, and treat you and your family with respect.
+      </p>
+      <ul class="mt-7 space-y-3.5">
+        <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold-soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#46594D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="text-[15.5px] text-ink/80"><b class="text-sage">Trained, experienced workers</b> — matched to you, not whoever’s free.</span></li>
+        <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold-soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#46594D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="text-[15.5px] text-ink/80"><b class="text-sage">The full range of supports</b> — from personal care to community, skills and transport.</span></li>
+        <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold-soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#46594D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="text-[15.5px] text-ink/80"><b class="text-sage">Consistent &amp; responsive</b> — a real local person answers when you call.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS (animated stepper) ================= -->
+<section id="how" class="mx-auto max-w-7xl px-5 py-20 sm:px-8">
+  <div class="max-w-2xl reveal">
+    <span class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold-deep">Getting started</span>
+    <h2 class="font-display mt-3 text-4xl leading-tight text-sage sm:text-5xl">Three easy steps</h2>
+  </div>
+
+  <div class="mt-10 grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-10">
+    <!-- step tabs -->
+    <div class="reveal flex flex-col gap-3" role="tablist" aria-label="Getting started steps">
+      <button class="step-btn active flex items-center gap-4 rounded-2xl border border-sage-soft bg-white px-6 py-5 text-left shadow-card" data-step="0" role="tab" aria-selected="true">
+        <span class="font-display text-3xl text-gold">01</span>
+        <span class="text-[16.5px] font-semibold text-sage">Get in touch</span>
+      </button>
+      <button class="step-btn flex items-center gap-4 rounded-2xl border border-sage-soft bg-white px-6 py-5 text-left shadow-card" data-step="1" role="tab" aria-selected="false">
+        <span class="font-display text-3xl text-gold">02</span>
+        <span class="text-[16.5px] font-semibold text-sage">We build your supports</span>
+      </button>
+      <button class="step-btn flex items-center gap-4 rounded-2xl border border-sage-soft bg-white px-6 py-5 text-left shadow-card" data-step="2" role="tab" aria-selected="false">
+        <span class="font-display text-3xl text-gold">03</span>
+        <span class="text-[16.5px] font-semibold text-sage">Start &amp; flourish</span>
+      </button>
+    </div>
+
+    <!-- animated panel -->
+    <div class="reveal relative overflow-hidden rounded-[2.2rem] border border-sage-soft bg-white p-8 shadow-soft sm:p-10" style="transition-delay:.12s">
+      <div class="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-gold-soft/50 blur-2xl"></div>
+      <div id="stepPanel" class="step-panel relative">
+        <span id="stepNum" class="font-display text-6xl text-gold sm:text-7xl">01</span>
+        <h3 id="stepTitle" class="font-display mt-3 text-3xl text-sage">Get in touch</h3>
+        <p id="stepBody" class="mt-3 max-w-lg text-[16px] leading-relaxed text-ink/75">Call us or send an enquiry below. We’ll have a friendly, no-pressure chat about what you’re looking for and answer any questions.</p>
+        <a href="#contact" class="arrow-btn mt-6 inline-flex items-center gap-2 rounded-full bg-sage px-6 py-3 text-[15px] font-semibold text-cream transition hover:bg-sage-dark">
+          Start the conversation
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="relative mt-8 flex items-center gap-2" aria-hidden="true">
+        <span class="step-dot active"></span>
+        <span class="step-dot"></span>
+        <span class="step-dot"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OUR PROMISE ================= -->
+<section class="bg-sage text-cream">
+  <div class="reveal mx-auto max-w-4xl px-5 py-20 text-center sm:px-8">
+    <img src="./flower.png" alt="" class="mx-auto h-14 w-14 opacity-90" />
+    <blockquote class="font-display mt-6 text-[1.9rem] leading-[1.3] text-cream sm:text-[2.4rem]">
+      “We started Avela Care because everyone deserves support from people who genuinely <span class="accent-italic" style="color:#F8C624">care</span> — and who treat you like family.”
+    </blockquote>
+    <p class="mt-6 text-[15px] font-medium text-cream/70">— The Avela Care team</p>
+  </div>
+</section>
+
+<!-- ================= CTA + CONTACT ================= -->
+<section id="contact" class="relative overflow-hidden">
+  <div class="pointer-events-none absolute -right-20 -bottom-20 h-80 w-80 rounded-full bg-gold-soft/60 blur-3xl"></div>
+  <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_0.9fr]">
+    <div class="reveal">
+      <h2 class="font-display text-4xl leading-tight text-sage sm:text-5xl">Let’s find the right support for you</h2>
+      <p class="mt-4 max-w-lg text-[16.5px] leading-relaxed text-ink/75">Tell us a little about what you need. We’ll get back to you within one business day — no pressure, no jargon.</p>
+      <div class="mt-8 space-y-4">
+        <a href="tel:0400000000" class="flex items-center gap-4 group">
+          <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+          <span><span class="block text-[13px] text-sage-mid">Call us</span><span class="block text-[17px] font-semibold text-sage">0400 000 000</span></span>
+        </a>
+        <a href="mailto:james@avelacare.com.au" class="flex items-center gap-4">
+          <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold-soft text-sage-dark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span><span class="block text-[13px] text-sage-mid">Email us</span><span class="block text-[17px] font-semibold text-sage">james@avelacare.com.au</span></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- form -->
+    <form id="contactForm" class="reveal rounded-3xl border border-sage-soft bg-white p-7 shadow-soft" style="transition-delay:.12s" novalidate>
+      <div class="grid gap-4">
+        <div><label for="cfName" class="text-[13px] font-semibold text-sage">Your name</label><input id="cfName" name="name" type="text" required class="mt-1.5 w-full rounded-xl border border-sage-soft bg-cream/50 px-4 py-3 text-[15px] outline-none focus:border-gold" placeholder="Jane Smith" /></div>
+        <div class="grid grid-cols-2 gap-4">
+          <div><label for="cfPhone" class="text-[13px] font-semibold text-sage">Phone</label><input id="cfPhone" name="phone" type="tel" class="mt-1.5 w-full rounded-xl border border-sage-soft bg-cream/50 px-4 py-3 text-[15px] outline-none focus:border-gold" placeholder="0400 000 000" /></div>
+          <div><label for="cfEmail" class="text-[13px] font-semibold text-sage">Email</label><input id="cfEmail" name="email" type="email" class="mt-1.5 w-full rounded-xl border border-sage-soft bg-cream/50 px-4 py-3 text-[15px] outline-none focus:border-gold" placeholder="you@email.com" /></div>
+        </div>
+        <div><label for="cfMessage" class="text-[13px] font-semibold text-sage">How can we help?</label><textarea id="cfMessage" name="message" rows="3" required class="mt-1.5 w-full rounded-xl border border-sage-soft bg-cream/50 px-4 py-3 text-[15px] outline-none focus:border-gold" placeholder="A little about the support you're looking for…"></textarea></div>
+        <div class="absolute -left-[9999px] top-auto" aria-hidden="true"><label>Company<input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+        <p id="cfStatus" class="hidden text-[14px] font-medium"></p>
+        <button id="cfSubmit" type="submit" class="arrow-btn mt-1 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 text-[15.5px] font-semibold text-sage-dark transition hover:bg-gold-deep">
+          Send enquiry
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-sage-dark text-cream/80">
+  <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div>
+      <img src="./logo.png" alt="Avela Care" class="h-12 w-auto brightness-0 invert opacity-90" />
+      <p class="mt-4 max-w-sm text-[14.5px] leading-relaxed text-cream/65">Warm, person-centred NDIS support across Lake Macquarie, Maitland and the Hunter. Here to help you flourish.</p>
+      <p class="mt-5 text-[13px] text-cream/50">NDIS support for plan &amp; self-managed participants</p>
+    </div>
+    <div>
+      <p class="text-[13px] font-semibold uppercase tracking-wider text-gold">Explore</p>
+      <ul class="mt-4 space-y-2.5 text-[14.5px]">
+        <li><a href="#services" class="hover:text-cream">Services</a></li>
+        <li><a href="#about" class="hover:text-cream">About us</a></li>
+        <li><a href="#how" class="hover:text-cream">Getting started</a></li>
+        <li><a href="#contact" class="hover:text-cream">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-[13px] font-semibold uppercase tracking-wider text-gold">Get in touch</p>
+      <ul class="mt-4 space-y-2.5 text-[14.5px]">
+        <li><a href="tel:0400000000" class="hover:text-cream">0400 000 000</a></li>
+        <li><a href="mailto:james@avelacare.com.au" class="hover:text-cream">james@avelacare.com.au</a></li>
+        <li>Lake Macquarie, Maitland &amp; Hunter, NSW</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-cream/10">
+    <div class="mx-auto max-w-7xl px-5 py-6 sm:px-8">
+      <p class="text-[13px] leading-relaxed text-cream/55">Avela Care acknowledges the Traditional Custodians of the land on which we work, and pays respect to Elders past and present.</p>
+      <p class="mt-3 text-[12.5px] text-cream/40">© 2026 Avela Care. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</main>
+
+<script>
+(function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Mobile menu ---- */
+  var burger = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobileMenu');
+  if (burger && menu) {
+    burger.addEventListener('click', function () {
+      menu.classList.toggle('hidden');
+      burger.setAttribute('aria-expanded', menu.classList.contains('hidden') ? 'false' : 'true');
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        menu.classList.add('hidden');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* ---- Scroll-reveal ---- */
+  var items = [].slice.call(document.querySelectorAll('.reveal, .reveal-group'));
+  function showAll() { items.forEach(function (el) { el.classList.add('in'); }); }
+  if (reduced || !('IntersectionObserver' in window)) {
+    showAll();
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        if (el.classList.contains('reveal-group')) {
+          [].slice.call(el.children).forEach(function (child, i) {
+            child.style.transitionDelay = (i * 90) + 'ms';
+          });
+        }
+        el.classList.add('in');
+        io.unobserve(el);
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---- Getting-started stepper (animated text) ---- */
+  var STEPS = [
+    { num: '01', title: 'Get in touch', body: 'Call us or send an enquiry below. We’ll have a friendly, no-pressure chat about what you’re looking for and answer any questions.' },
+    { num: '02', title: 'We build your supports', body: 'We get to know your goals and your plan, then match you with the right workers and a schedule that fits your life.' },
+    { num: '03', title: 'Start & flourish', body: 'Your supports begin — and we keep checking in to make sure everything is working beautifully for you.' }
+  ];
+  var tabs = [].slice.call(document.querySelectorAll('.step-btn'));
+  var dots = [].slice.call(document.querySelectorAll('.step-dot'));
+  var panel = document.getElementById('stepPanel');
+  var numEl = document.getElementById('stepNum');
+  var titleEl = document.getElementById('stepTitle');
+  var bodyEl = document.getElementById('stepBody');
+  var current = 0, timer = null;
+
+  function render(i) {
+    numEl.textContent = STEPS[i].num;
+    titleEl.textContent = STEPS[i].title;
+    bodyEl.textContent = STEPS[i].body;
+    tabs.forEach(function (t, j) {
+      t.classList.toggle('active', j === i);
+      t.setAttribute('aria-selected', j === i ? 'true' : 'false');
+    });
+    dots.forEach(function (d, j) { d.classList.toggle('active', j === i); });
+  }
+  function go(i) {
+    if (i === current) return;
+    current = i;
+    if (reduced || !panel) { render(i); return; }
+    panel.classList.add('out');
+    setTimeout(function () { render(i); panel.classList.remove('out'); }, 300);
+  }
+  function schedule() {
+    if (timer) clearInterval(timer);
+    if (!reduced) timer = setInterval(function () { go((current + 1) % STEPS.length); }, 5500);
+  }
+  if (tabs.length && panel && numEl && titleEl && bodyEl) {
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { go(i); schedule(); });
+    });
+    schedule();
+  }
+
+  /* ---- Contact form ---- */
+  var form = document.getElementById('contactForm');
+  var statusEl = document.getElementById('cfStatus');
+  var submitBtn = document.getElementById('cfSubmit');
+  function showStatus(msg, ok) {
+    statusEl.textContent = msg;
+    statusEl.classList.remove('hidden');
+    statusEl.style.color = ok ? '#2C3A31' : '#B4231F';
+  }
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = form.name.value.trim();
+      var phone = form.phone.value.trim();
+      var email = form.email.value.trim();
+      var message = form.message.value.trim();
+      if (!name || !message) { showStatus('Please add your name and a short message.', false); return; }
+      if (!phone && !email) { showStatus('Please add a phone number or email so we can reach you.', false); return; }
+      submitBtn.disabled = true;
+      submitBtn.style.opacity = '0.6';
+      showStatus('Sending…', true);
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: name, phone: phone, email: email, message: message, company: form.company.value })
+      }).then(function (r) {
+        if (r.ok) {
+          form.innerHTML = '<div style="text-align:center;padding:28px 8px;"><p class="font-display" style="font-size:26px;color:#46594D;">Thank you!</p><p style="margin-top:10px;font-size:15px;color:#2B322Dbb;line-height:1.6;">Your enquiry has been sent. We’ll be in touch within one business day.</p></div>';
+        } else {
+          throw new Error('send_failed');
+        }
+      }).catch(function () {
+        submitBtn.disabled = false;
+        submitBtn.style.opacity = '1';
+        showStatus('Sorry, something went wrong. Please email us directly at james@avelacare.com.au or give us a call.', false);
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
